@@ -38,7 +38,7 @@ Download `Outpost-Launcher-Setup-x.y.z.exe` from the **Releases** page and run i
 You need [Node.js](https://nodejs.org/) 18 or newer.
 
 ```
-git clone https://github.com/YOUR-NAME/outpost-launcher.git
+git clone https://github.com/furycancrit/outpost-launcher.git
 cd outpost-launcher
 npm install
 npm start                          # run it without installing
