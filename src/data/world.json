@@ -1,0 +1,226 @@
+{
+ "power": {
+  "33A2311D4AE64B361CCE27BC9F313C8B": {
+   "Start_Zone1": 1,
+   "Start_Zone2": 3,
+   "Start_Zone3": 5,
+   "Start_Zone4": 9,
+   "Start_Zone5": 15,
+   "Normal_Zone1": 19
+  },
+  "D477605B4FA48648107B649CE97FCF27": {
+   "Normal_Zone1": 19,
+   "Normal_Zone2": 23,
+   "Normal_Zone3": 28,
+   "Normal_Zone4": 34,
+   "Normal_Zone5": 40,
+   "Hard_Zone1": 46
+  },
+  "E6ECBD064B153234656CB4BDE6743870": {
+   "Hard_Zone1": 46,
+   "Hard_Zone2": 52,
+   "Hard_Zone3": 58,
+   "Hard_Zone4": 64,
+   "Hard_Zone5": 70
+  },
+  "D9A801C5444D1C74D1B7DAB5C7C12C5B": {
+   "Nightmare_Zone1": 76,
+   "Nightmare_Zone2": 82,
+   "Nightmare_Zone3": 88,
+   "Nightmare_Zone4": 94,
+   "Nightmare_Zone5": 100,
+   "Endgame_Zone1": 108,
+   "Endgame_Zone2": 116,
+   "Endgame_Zone3": 124,
+   "Endgame_Zone4": 132,
+   "Endgame_Zone5": 140,
+   "Endgame_Zone6": 160
+  },
+  "ventures": {
+   "Phoenix_Zone02": 3,
+   "Phoenix_Zone03": 5,
+   "Phoenix_Zone05": 15,
+   "Phoenix_Zone07": 23,
+   "Phoenix_Zone09": 34,
+   "Phoenix_Zone11": 46,
+   "Phoenix_Zone13": 58,
+   "Phoenix_Zone15": 70,
+   "Phoenix_Zone17": 82,
+   "Phoenix_Zone19": 94,
+   "Phoenix_Zone21": 108,
+   "Phoenix_Zone23": 124,
+   "Phoenix_Zone25": 140
+  }
+ },
+ "categories": {
+  "quest": [
+   "1stTrapTheStorm",
+   "BuildOff",
+   "Day1_C",
+   "Day18257",
+   "DeployTheProbe",
+   "DtM",
+   "FightTheGunslinger",
+   "HotelHuskEscape",
+   "Kidnapped",
+   "Landmark",
+   "MerryHellMaze",
+   "PlankHarbor3Gate",
+   "PtS",
+   "StabilizeTheRift",
+   "StC",
+   "StormQuest2018Landmark",
+   "VindermanMansion",
+   "WatchTheSkies",
+   "TestTheSuit",
+   "FinalFrontier",
+   "FinalRehearsal",
+   "AdventureRevenge",
+   "Yarrr"
+  ],
+  "atlas": [
+   "1Gate",
+   "Cat1FtS",
+   "GateSingle"
+  ],
+  "atlas-c2": [
+   "2Gates"
+  ],
+  "atlas-c3": [
+   "3Gates"
+  ],
+  "atlas-c4": [
+   "4Gates"
+  ],
+  "dtb": [
+   "DtB"
+  ],
+  "dte": [
+   "DestroyTheEncampments",
+   "DtE"
+  ],
+  "eac": [
+   "EliminateAndCollect"
+  ],
+  "ets": [
+   "EtS_C",
+   "EtShelter",
+   "EvacuateTheSurvivors"
+  ],
+  "mini-boss": [
+   "DUDEBRO"
+  ],
+  "htm": [
+   "HTM_C"
+  ],
+  "htr": [
+   "HitTheRoad",
+   "Mayday"
+  ],
+  "ptp": [
+   "ProtectThePresents"
+  ],
+  "radar": [
+   "BuildtheRadarGrid"
+  ],
+  "refuel": [
+   "RefuelTheBase"
+  ],
+  "rescue": [
+   "EtSurvivors"
+  ],
+  "resupply": [
+   "Resupply"
+  ],
+  "rocket": [
+   "LtR"
+  ],
+  "rtd": [
+   "RetrieveTheData",
+   "RtD"
+  ],
+  "rtl": [
+   "LaunchTheBalloon",
+   "LtB",
+   "RideTheLightning",
+   "RtL"
+  ],
+  "rts": [
+   "PowerTheStormShield",
+   "RtS"
+  ],
+  "stn": [
+   "SurviveTheNight"
+  ],
+  "storm-shield": [
+   "Outpost"
+  ],
+  "tts": [
+   "TrapTheStorm"
+  ]
+ },
+ "modifiers": {
+  "elementalzonefireenableitem": "Fire Storm",
+  "elementalzonenatureenableitem": "Nature Storm",
+  "elementalzonewaterenableitem": "Ice Storm",
+  "gm_basehusk_ondeath_explode": "Exploding Deathbomb",
+  "gm_basehusk_ondmgdealt_metalcorrosion": "Metal Corrosion",
+  "gm_enemy_hideonminimap": "Uncharted Enemies",
+  "gm_enemy_ondeath_applyspeedmods": "Frenzied Deathburst",
+  "gm_enemy_ondeath_areaheal": "Healing Deathburst",
+  "gm_enemy_ondeath_spawndamagepool": "Acid Pools",
+  "gm_enemy_ondeath_spawnenemyrangeresistpool": "Smoke Screens",
+  "gm_enemy_ondeath_spawnplayerslowpool": "Slowing Pools",
+  "gm_enemy_ondmgdealt_slowdownfoe": "Slowing Attacks",
+  "gm_enemy_ondmgdealt_lifeleech": "Life Leech Attacks",
+  "gm_enemy_ondmgreceived_speedbuff": "Quickened",
+  "gm_enemy_onhitweakenbuildings": "Wall Weakening",
+  "minibossenableprimarymissionitem": "Epic Mini Boss",
+  "gm_constructor_buildcost_buff": "Building Constructors",
+  "gm_constructor_damage_buff": "Adept Constructors",
+  "gm_ninja_abilityrate_buff": "Focused Ninjas",
+  "gm_ninja_damage_buff": "Adept Ninjas",
+  "gm_ninja_jumpheight_buff": "Leaping Ninjas",
+  "gm_ninja_sword_damagebuff": "Sword Ninjas",
+  "gm_outlander_damage_buff": "Adept Outlander",
+  "gm_outlander_tech_buff": "Upgraded Outlanders",
+  "gm_soldier_abilityrate_buff": "Well Drilled Soldiers",
+  "gm_soldier_assaultrifle_buff": "Headshot Soldiers",
+  "gm_soldier_damage_buff": "Adep Soldier",
+  "gm_hero_tech_buff": "Adept Abilities",
+  "gm_trap_buff": "Powerful Traps",
+  "gm_player_assaultrifle_damage_buff": "Powerful Assault Rifles",
+  "gm_player_axesscythesdamage_buff": "Powerful Axes And Scythes",
+  "gm_player_bluntdamage_buff": "Powerful Clubs And Hardware",
+  "gm_player_energy_damagebuff": "Powerful Energy Attacks",
+  "gm_player_explosive_damagebuff": "Powerful Explosives",
+  "gm_player_meleeknockback_buff": "Knockback Melee Attacks",
+  "gm_player_ondmgdealt_lifeleech": "Melee Life Leech",
+  "gm_player_onshielddestroyed_aoe": "Concussive Shieldbreak",
+  "gm_player_pistol_damagebuff": "Powerful Pistols",
+  "gm_player_shotgun_damagebuff": "Powerful Shotguns",
+  "gm_player_smg_damage_buff": "Powerful SMGs",
+  "gm_player_sniperrifle_damagebuff": "Powerful Sniper Rifles",
+  "gm_player_spearsworddamage_buff": "Powerful Swords And Spears",
+  "gm_phoenix_closequarters": "Short Range",
+  "gm_phoenix_superheroic": "Super Soldier",
+  "gm_phoenix_superconstructor": "Super Constructor",
+  "gm_phoenix_superninja": "Super Ninja",
+  "gm_phoenix_superoutlander": "Super Outlander"
+ },
+ "stormKing": {
+  "CannyValley": "Hard_Zone5_Dudebro",
+  "TwinePeaks": "Nightmare_Zone10_Dudebro"
+ },
+ "groups": [
+  "atlas",
+  "atlas-c2",
+  "atlas-c3",
+  "atlas-c4",
+  "dtb",
+  "ets",
+  "rtd",
+  "rtl",
+  "rts"
+ ]
+}

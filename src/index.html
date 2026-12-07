@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Outpost Launcher</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif;background:#14141a;color:#e8e8ee}
+header{display:flex;align-items:center;gap:8px;padding:12px 20px;border-bottom:1px solid #2c2c38}
+header h1{font-size:18px;margin:0 16px 0 0}
+.tab{background:none;border:0;color:#8a8a99;padding:8px 12px;border-radius:6px;cursor:pointer;font:inherit}
+.tab.on{background:#2c2c38;color:#fff}
+main{padding:20px}h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#8a8a99;margin:24px 0 8px}
+.card{background:#1d1d26;border:1px solid #2c2c38;border-radius:8px;padding:12px;margin-bottom:8px}
+.row{display:flex;align-items:center;gap:10px}.row .grow{flex:1}
+button,select,input{font:inherit}
+button{background:#5b5bd6;color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+button.sec{background:#2c2c38}button:disabled{opacity:.5}
+input,select{background:#1d1d26;color:inherit;border:1px solid #2c2c38;border-radius:6px;padding:8px}
+input{width:100%}.muted{color:#8a8a99;font-size:12px}#msg{min-height:20px;margin-top:12px;color:#f0b429}
+.hide{display:none}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.filters input{width:200px}.tag{display:inline-block;background:#2c2c38;border-radius:4px;padding:2px 8px;margin:2px 4px 2px 0;font-size:12px}
+.tag.vb{background:#6b4eff}.zone{font-size:12px;color:#8a8a99}.code{font-family:ui-monospace,monospace;background:#0e0e12;padding:6px 8px;border-radius:6px;word-break:break-all;user-select:all}
+.lbl{display:flex;align-items:center;gap:6px;color:#8a8a99;font-size:13px}.alert{display:flex;gap:12px;align-items:flex-start}.alert.done{opacity:.45}.alert input[type=checkbox]{width:20px;height:20px;margin:0 0 0 12px;flex:none;cursor:pointer;vertical-align:middle}.alert img.ico{width:52px;height:52px;flex:none;object-fit:contain}.head{display:flex;align-items:center}.alert .body{flex:1;min-width:0}.tag.r-sr{background:#7a4a1f}.tag.r-vr{background:#5b2f78}.tag.r-r{background:#27506f}.tag.r-uc{background:#1c5a43}.mods{margin-top:4px}.tag.players{margin-left:10px;background:#2c2c38;color:#bdbdca}.tag.players.p4{background:#1f5f8f;color:#fff}.xp{margin-top:10px;padding-top:10px;border-top:1px solid #2c2c38}
+</style></head><body>
+<header style="flex-wrap:wrap"><h1>Outpost Launcher</h1>
+<button class="tab on" data-tab="activity">Activity</button>
+<button class="tab" data-tab="llamas">Llamas</button>
+<button class="tab" data-tab="alerts">Mission Alerts</button>
+<button class="tab" data-tab="ventures">Ventures</button>
+<button class="tab" data-tab="social">Social</button>
+<button class="tab" data-tab="accounts">Accounts</button></header>
+<main>
+<section id="activity"><div class="filters"><button class="sec" id="actRefresh">Refresh all</button></div><div id="actList"></div></section>
+<section id="llamas" class="hide"><div class="filters"><button class="sec" id="llamaRefresh">Refresh</button></div><div id="llamaList"></div></section>
+<section id="ventures" class="hide"><div id="venList"></div></section>
+<section id="social" class="hide"><div id="socList"></div></section>
+<section id="alerts" class="hide">
+  <p class="muted" style="margin-top:0">Tick a mission when you've finished it. Your ticks are saved, and ticked missions fade so you can see what's left.</p>
+  <div class="filters">
+    <label class="lbl">Show <select id="fshow"><option value="all">All missions</option><option value="todo">Not done yet</option><option value="done">Done</option></select></label>
+    <label class="lbl">Sort by <select id="fsort">
+      <option value="power-hi">Power level: highest first</option><option value="power-lo">Power level: lowest first</option>
+      <option value="time">Ending soonest</option><option value="zone">Zone</option>
+      <option value="todo-first">Not done first</option><option value="done-first">Done first</option></select></label>
+  </div>
+  <div class="filters">
+    <select id="fz"><option value="">All zones</option></select>
+    <select id="fr"><option value="">All rewards</option></select>
+    <label><input type="checkbox" id="fv" style="width:auto"> V-Bucks only</label>
+    <input id="fs" placeholder="Search missions">
+  </div>
+  <div class="filters"><button class="sec" id="refresh">Refresh</button><button class="sec" id="clearDone">Clear all ticks</button><span class="muted" id="status"></span></div>
+  <div id="alist"></div>
+</section>
+<section id="accounts" class="hide">
+  <h2>Accounts</h2><div id="list"></div>
+  <h2>Add account</h2>
+  <p class="muted">Sign in to Epic in your browser, copy the <b>authorizationCode</b> value from the page that opens, paste it below and press <b>Authorization code</b>. If you already have an exchange code (for example from another account's <b>Exchange code</b> button), paste it and press <b>Exchange code</b> instead. Treat these keys like passwords.</p>
+  <p><button class="sec" id="open">Open Epic sign-in page</button></p>
+  <p><input id="code" placeholder="Enter login key" autocomplete="off"></p>
+  <div class="row"><button id="add">Authorization code</button><button id="addx" class="sec">Exchange code</button></div>
+  <h2>Game folder</h2>
+  <div class="card row"><span id="path" class="muted grow"></span><button class="sec" id="pick">Change</button></div>
+  <div id="msg"></div>
+  <p class="muted">Unofficial. Not affiliated with Epic Games.</p>
+</section>
+</main><script src="app.js"></script></body></html>

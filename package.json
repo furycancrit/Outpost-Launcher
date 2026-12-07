@@ -1,0 +1,66 @@
+{
+  "name": "outpost-launcher",
+  "productName": "Outpost Launcher",
+  "version": "1.5.0",
+  "description": "Account and launch manager for Fortnite Save the World",
+  "author": {
+    "name": "Outpost",
+    "email": "outpost@example.com"
+  },
+  "license": "GPL-3.0",
+  "main": "src/main.js",
+  "scripts": {
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "com.outpost.launcher",
+    "productName": "Outpost Launcher",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Outpost Launcher",
+      "uninstallDisplayName": "Outpost Launcher"
+    },
+    "linux": {
+      "target": "deb",
+      "category": "Game",
+      "icon": "build/icon.png",
+      "maintainer": "Outpost <outpost@example.com>"
+    },
+    "deb": {
+      "afterInstall": "build/postinst.sh",
+      "afterRemove": "build/postrm.sh",
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "xdg-utils",
+        "libatspi2.0-0",
+        "libuuid1",
+        "libsecret-1-0"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "homepage": "https://example.com"
+}
