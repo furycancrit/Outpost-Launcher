@@ -37,7 +37,9 @@
       "uninstallDisplayName": "Outpost Launcher"
     },
     "linux": {
-      "target": "deb",
+      "target": [
+        "AppImage"
+      ],
       "category": "Game",
       "icon": "build/icon.png",
       "maintainer": "Outpost <outpost@example.com>"
@@ -56,7 +58,11 @@
         "libuuid1",
         "libsecret-1-0"
       ]
-    }
+    },
+    "appImage": {
+      "artifactName": "Outpost-Launcher-${version}-x86_64.AppImage"
+    },
+    "afterPack": "build/afterPack.js"
   },
   "devDependencies": {
     "electron": "^33.2.0",
