@@ -53,4 +53,4 @@ Login keys and device secrets are stored encrypted using your system keyring. Tr
 
 Licensed under the **GNU GPL v3.0**, see [LICENSE](LICENSE).
 
-Outpost reuses data tables and mission icons from [Aerial Launcher](https://github.com/Aerial-Launcher) (GPL-3.0), and hero names from [stw_fortnite_ids](https://github.com/pirica/stw_fortnite_ids). Fortnite and all related artwork belong to Epic Games.
+Outpost reuses data tables and mission icons from [Aerial Launcher](https://github.com/Ciensprog/Aerial-Launcher) (GPL-3.0), and hero names from [stw_fortnite_ids](https://github.com/pirica/stw_fortnite_ids). Fortnite and all related artwork belong to Epic Games.
